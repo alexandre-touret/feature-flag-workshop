@@ -19,11 +19,11 @@ You will set up the environment in Github Codespaces and understand how to run i
 
 | Skill                                     | Level        | 
 |-------------------------------------------|--------------|
-| [Java](https://www.oracle.com/java/)      | intermediate |   
+| [Java](https://www.oracle.com/java/)      | novice       | 
 | [Maven](https://www.maven.apache.org/)    | novice       |
 | [Quarkus](https://quarkus.io)             | novice       |
 | [Angular](https://angular.io)             | novice       |
-| [REST API](https://www.maven.apache.org/) | proficient   |
+| [REST API](https://www.maven.apache.org/) | novice       |
 
 ### Icons & Conventions
 
